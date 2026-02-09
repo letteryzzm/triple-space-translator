@@ -1,0 +1,10 @@
+{
+  "translator": {
+    "apiType": "free",
+    "apiKey": "",
+    "apiSecret": ""
+  },
+  "keyboard": {
+    "tripleSpaceThreshold": 500
+  }
+}
